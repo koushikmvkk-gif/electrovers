@@ -1,0 +1,86 @@
+solid m
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 100 0 0
+vertex 100 0 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 100 0 5
+vertex 0 0 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 100 30 0
+vertex 100 0 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 5
+vertex 100 0 5
+vertex 100 30 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 100 0 0
+vertex 100 30 0
+vertex 100 30 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 100 0 0
+vertex 100 30 5
+vertex 100 0 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 0 30 0
+vertex 100 30 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 5
+vertex 100 30 5
+vertex 0 30 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 100 30 0
+vertex 0 30 0
+vertex 0 30 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 100 30 0
+vertex 0 30 5
+vertex 100 30 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 30 0
+vertex 0 0 0
+vertex 0 0 5
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 30 0
+vertex 0 0 5
+vertex 0 30 5
+endloop
+endfacet
+endsolid m
